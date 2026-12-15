@@ -1,0 +1,18 @@
+{
+  "_paths": "detector / classifier are relative to the checkpoint root ($SODA_CHECKPOINT_ROOT, default <repo>/checkpoints).",
+  "_description": "Deployment configuration used to freeze the AI signals of the pilot reader study. Values copied from the pilot's frozen config; see docs/REPRODUCIBILITY.md#operating-points.",
+  "detector": "detector/soda_detector_yolo11n.pt",
+  "classifier": "classifier/beta_seed2.pt",
+  "_classifier_note": "seed 2 of the headline run = lowest validation Beta-Binomial NLL among seeds 0-4 (0.7627); identical file to best_model.pt of the research run.",
+  "backbone": "convnext_tiny",
+  "use_cbam": false,
+  "img_size": 224,
+  "det_conf": 0.25,
+  "align": true,
+  "tau": 0.0932,
+  "_tau_source": "argmax validation F2 (metrics.best_tau_f2) of the seed-2 model on the DETECTOR-crop validation split (dataset-patient-yolo/val); val F2 = 0.4575.",
+  "tier_cut_low": 0.4447,
+  "tier_cut_high": 0.4931,
+  "_tier_source": "tertiles of |p_hat - 0.5| of the seed-2 model on the detector-crop validation split (disagreement.tertile_cuts). On the d = 1 - 2|p_hat - 0.5| scale: warning if d > 0.1106, confident if d <= 0.0138.",
+  "_paper_headline_note": "The paper's headline metrics use, per seed, tau = argmax F2 on the GT-crop validation split (seed 2: 0.2516; 5-seed mean 0.2395). This file is the single-model deployment configuration, not the headline evaluation protocol."
+}

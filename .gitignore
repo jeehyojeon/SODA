@@ -1,0 +1,50 @@
+# --- data, weights and generated outputs (never commit) ---------------------
+data/
+checkpoints/
+outputs/
+experiments/**/outputs*/
+experiments/**/results*/
+experiments/**/figures/
+experiments/**/tables/
+experiments/**/logs/
+experiments/**/_shared_crop_cache/
+experiments/**/crop_cache/
+experiments/**/eval_crops/
+experiments/**/_mask_cache/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.npz
+*.npy
+
+# --- local databases and access files -----------------------------------
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+links*.txt
+.admin_key
+ngrok*
+cloudflared*
+
+# --- secrets and local configuration ---------------------------------------
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+wandb/
+.netrc
+
+# --- Python / editors -------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store

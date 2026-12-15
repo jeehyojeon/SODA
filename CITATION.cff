@@ -1,0 +1,81 @@
+# To be completed when available: date-released, and the paper's DOI / page numbers.
+cff-version: 1.2.0
+message: "If you use this code or the SODA dataset, please cite the paper below."
+title: "SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment"
+type: software
+repository-code: "https://github.com/jeehyojeon/SODA"
+license: MIT
+version: "1.0"
+authors:
+  - family-names: Jeon
+    given-names: Jeehyo
+    affiliation: Korea University
+  - family-names: Lee
+    given-names: Sangho
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Kim
+    given-names: Yerim
+    affiliation: Korea University
+  - family-names: Seo
+    given-names: Joon
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Go
+    given-names: Hyeonji
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Choi
+    given-names: Kyoung Hee
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Yoo
+    given-names: Saeim
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Park
+    given-names: Seong Yeon
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Choi
+    given-names: Hye Jin
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Ahn
+    given-names: Jungho
+    affiliation: Sungkyunkwan University
+  - family-names: Kim
+    given-names: Jee Hyun
+    affiliation: CHA University Fertility Center Bundang
+  - family-names: Yoon
+    given-names: Susik
+    affiliation: CHA University Fertility Center Bundang
+keywords:
+  - sperm morphology
+  - annotation disagreement
+  - Beta-Binomial
+  - uncertainty
+  - human-AI collaboration
+preferred-citation:
+  type: conference-paper
+  title: "SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment"
+  authors:
+    - family-names: Jeon
+      given-names: Jeehyo
+    - family-names: Lee
+      given-names: Sangho
+    - family-names: Kim
+      given-names: Yerim
+    - family-names: Seo
+      given-names: Joon
+    - family-names: Go
+      given-names: Hyeonji
+    - family-names: Choi
+      given-names: Kyoung Hee
+    - family-names: Yoo
+      given-names: Saeim
+    - family-names: Park
+      given-names: Seong Yeon
+    - family-names: Choi
+      given-names: Hye Jin
+    - family-names: Ahn
+      given-names: Jungho
+    - family-names: Kim
+      given-names: Jee Hyun
+    - family-names: Yoon
+      given-names: Susik
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027

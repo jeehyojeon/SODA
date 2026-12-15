@@ -1,0 +1,31 @@
+{
+  "_description": "Effective training configuration of the SODA headline model (ConvNeXt-Tiny + Beta-Binomial head). Documentation of record: these values are what soda/config.py's TrainConfig defaults plus the 'lr2e-05_wd1e-04_img224' variant of experiments/ablation/run_ablation_tiny_hparams_stage1.py resolve to. tests/test_configs.py fails if the code and this file ever disagree. Editing this file does NOT change training.",
+  "variant": "lr2e-05_wd1e-04_img224",
+  "runner": "experiments/ablation/run_ablation_tiny_hparams_stage1.py",
+  "train_config": {
+    "condition": "beta",
+    "backbone": "convnext_tiny",
+    "pretrained": true,
+    "img_size": 224,
+    "use_cbam": false,
+    "augment": true,
+    "lr": 2e-05,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "max_epochs": 30,
+    "patience": 10,
+    "grad_clip": 5.0,
+    "num_workers": 0,
+    "selection_metric": "val_beta_binomial_nll"
+  },
+  "seeds": [0, 1, 2, 3, 4],
+  "data": {
+    "train": "dataset-patient/train/obb (GT crops)",
+    "val": "dataset-patient/val/obb (GT crops)",
+    "test": "dataset-patient-yolo/test/obb (detector crops, conf 0.25, greedy 1:1 IoU>=0.5, head-aligned)"
+  },
+  "optimizer": "Adam(lr, weight_decay); unweighted loss; plain shuffling (no class-balanced sampler); grad-norm clip 5.0",
+  "augmentation": "horizontal and vertical flip, each p=0.5, seeded torch.Generator(1000 + seed)",
+  "checkpoint_selection": "epoch with the minimum validation Beta-Binomial NLL; early stop after 10 epochs without improvement",
+  "decision_threshold": "per seed, argmax F2 on the validation split (metrics.best_tau_f2), frozen and applied to test"
+}

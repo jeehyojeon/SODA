@@ -1,0 +1,20 @@
+# SODA -- Python 3.10.
+# Versions below are the ones the release was tested with (CPU, Linux; see docs/REPRODUCIBILITY.md).
+# Install PyTorch/torchvision for your platform first (https://pytorch.org), e.g. a CUDA build
+# for training; the tested CPU build was torch 2.7.1 / torchvision 0.22.1.
+torch==2.7.1
+torchvision==0.22.1
+timm==1.0.22                 # ConvNeXt-Atto / other backbones of the backbone and baseline sweeps
+ultralytics==8.3.159         # YOLO11n detector (AGPL-3.0, see docs/CHECKPOINTS.md)
+opencv-python==5.1.0.95
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+pillow==12.3.0
+tqdm==4.70.1
+PyYAML==6.0.4
+
+# tests
+pytest==9.2.0
