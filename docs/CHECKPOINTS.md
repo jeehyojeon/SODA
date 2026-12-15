@@ -20,8 +20,7 @@ checkpoints/
 
 ## Normality classifier (5 seeds)
 
-Licence: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), the same as the
-SODA dataset they were trained on.
+Licence: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
 | file | seed | bytes | MD5 |
 |---|---:|---:|---|

@@ -102,7 +102,7 @@ Head alignment uses a tail-direction heuristic on the blue channel; see
 | Code in this repository | [MIT](LICENSE) |
 | Classifier checkpoints (`beta_seed{0..4}.pt`) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | Detector checkpoint (`soda_detector_yolo11n.pt`) | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), as it was trained with Ultralytics YOLO |
-| SODA dataset | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| SODA dataset | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 
 The detection code uses Ultralytics YOLO (AGPL-3.0), so distributing it together with
 Ultralytics is subject to the AGPL-3.0.
