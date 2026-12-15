@@ -11,7 +11,7 @@ and the detector-crop generator (``experiments/ablation/gen_yolo_crops.py``) rea
     <data_root>/dataset-patient/{split}/labels/{fov}.txt   # "{votes} cx cy w h" per line
 
 This script creates both from ``<data_root>/SODA_v1.0`` (the extracted
-SODA_v1.0.zip, https://drive.google.com/drive/folders/10gdgW8VR3_GMXJQcTjZuYPTz2CnTGgkI).
+SODA_v1.0.zip; the download link can be found in the paper).
 
 Paper split (default, ``--split-column paper_role``)
     Uses the ``paper_role`` column, i.e. exactly the 3,205 / 698 / 645 training /
@@ -89,7 +89,7 @@ def main() -> int:
     inst_csv = os.path.join(rel, "annotations", "instances.csv")
     if not os.path.exists(inst_csv):
         print(f"[prepare] not found: {inst_csv}\n"
-              f"          Download SODA_v1.0.zip from https://drive.google.com/drive/folders/10gdgW8VR3_GMXJQcTjZuYPTz2CnTGgkI "
+              f"          Download SODA_v1.0.zip (link in the paper) "
               f"and extract it so that {rel}/annotations/instances.csv exists.", file=sys.stderr)
         return 1
     with open(inst_csv, newline="") as f:

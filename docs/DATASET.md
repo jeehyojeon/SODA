@@ -1,9 +1,9 @@
 # Dataset
 
-The SODA dataset is distributed separately on Google Drive:
-**SODA Dataset v1.0**, [`SODA_v1.0.zip`](https://drive.google.com/drive/folders/10gdgW8VR3_GMXJQcTjZuYPTz2CnTGgkI),
-licence CC BY-NC 4.0. Its own README (inside the archive) is the reference
-description; this page only explains how the code uses it.
+The SODA dataset (**SODA Dataset v1.0**, `SODA_v1.0.zip`) is distributed
+separately; the download link can be found in the paper. Its own README (inside
+the archive) is the reference description; this page only explains how the code
+uses it.
 
 ## Contents in brief
 
@@ -47,7 +47,7 @@ patient-disjoint). The detector was trained on an earlier, non-patient-wise spli
 
 ## Preparing the data for the code
 
-1. Download `SODA_v1.0.zip` from [Google Drive](https://drive.google.com/drive/folders/10gdgW8VR3_GMXJQcTjZuYPTz2CnTGgkI) and extract it so that this
+1. Download `SODA_v1.0.zip` (link in the paper) and extract it so that this
    file exists:
 
    ```

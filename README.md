@@ -6,7 +6,7 @@ Official code for our paper in the AAAI 2027 AI for Social Impact Track.
 |---|---|
 | Paper | *to be added* |
 | Extended version | *arXiv link to be added* |
-| Dataset | [Google Drive](https://drive.google.com/drive/folders/10gdgW8VR3_GMXJQcTjZuYPTz2CnTGgkI) (`SODA_v1.0.zip`, CC BY-NC 4.0) |
+| Dataset | The dataset link can be found in the paper. |
 | Checkpoints and prediction files | [GitHub Releases (v1.0)](https://github.com/jeehyojeon/SODA/releases/tag/v1.0) |
 
 SODA is trained on the votes of five embryologists instead of a single majority label.
