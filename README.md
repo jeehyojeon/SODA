@@ -5,7 +5,7 @@ Official code for our paper in the AAAI 2027 AI for Social Impact Track.
 | | |
 |---|---|
 | Paper | *to be added* |
-| Extended version | *arXiv link to be added* |
+| Extended version | [arXiv:2612.24339](https://arxiv.org/abs/2612.24339) |
 | Dataset | The dataset link can be found in the paper. |
 | Checkpoints and prediction files | [GitHub Releases (v1.0)](https://github.com/jeehyojeon/SODA/releases/tag/v1.0) |
 
